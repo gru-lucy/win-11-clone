@@ -38,8 +38,8 @@
     "translation-check": "^1.1.0"
   },
   "scripts": {
-    "start": "vite",
-    "build": "vite build",
+    "start": "node init && vite",
+    "build": "node init && vite build",
     "ghbuild": "CI=false vite build",
     "prettier": "prettier --write .",
     "turbuild": "react-scripts build",
